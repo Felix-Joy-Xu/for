@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:11:04.985586+00:00",
+ "updatedAt": "2026-12-27T17:41:26.187696+00:00",
  "siteTotals": {
   "models": 226815,
   "datasets": 38356,
@@ -10,7 +10,7 @@
  "sections": {
   "datasets": {
    "collected": 15721,
-   "termsCompleted": 0
+   "termsCompleted": 2584
   },
   "skills": {
    "collected": 76579,
